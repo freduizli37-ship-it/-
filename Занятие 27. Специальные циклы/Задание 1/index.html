@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Программирование в среде JavaScript</title>
+</head>
+<body>
+    <header>
+        <h1 align="center">Управляющие конструкции</h1>
+    </header>
+
+    <script>
+        let teams =
+        {
+            id: 1,
+            name: "Aerosmith",
+            alias: "aerosmith",
+            country: "США",
+            content: "Группа Aerosmith ...",
+            date: 1970,
+            style: "хард-рок",
+            link: "https://ru.wikipedia.org/wiki/Aerosmith",
+        }
+
+        let code = "<form>";
+            for (let k in teams){
+                code += '<input type = "text" name"' + k + '"value="' + teams[k] + '"><br>';
+            }
+            code += '<button type="button"> редактировать </button> <form>';
+                document.write(code);
+
+        
+    </script>
+
+</body>
+</html>

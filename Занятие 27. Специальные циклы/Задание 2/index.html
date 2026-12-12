@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Программирование в среде JavaScript</title>
+</head>
+<body>
+    <header>
+        <h1 align="center">Управляющие конструкции</h1>
+    </header>
+
+    <script>
+        let teams =
+        {
+            id: 1,
+            name: "Aerosmith",
+            alias: "aerosmith",
+            country: "США",
+            content: "Группа Aerosmith ...",
+            date: 1970,
+            style: "хард-рок",
+            link: "https://ru.wikipedia.org/wiki/Aerosmith",
+            albums: [
+                ['Aerosmith', 8, 1973], /* название, количество композиций, дата выхода */
+                ['Rocks', 9, 1976],
+                ['Toys in the Attic', 9, 1975]
+            ]
+        };
+        var html = '<div style = "border:3px solid #06266f; background-color:#87ceeb; padding:15px; width:500px; color: #06266f" >';
+        for (key in teams){
+            html+=`
+               ${teams[key]}<br>
+            `;
+            if(key=="albums"){
+                html +=`<p> Aльбомы </p><ol>`;
+                    for (var i=0; i<teams[key].length; i++ ) {
+                        html += `<li><b>${teams[key][i][0]}</b><ul><li>Количество композиций: ${teams[key][i][1]}</li><li>Дата выпуска: ${teams[key][i][2]}</li></ul></li>`;
+            }
+ 
+            }
+        }
+        document.write(html);
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        /*let code = '<div style = "solid gray; width:400px;" >'
+            for (let k in teams) {
+                if (k=="albums"){
+                    code += "<h3> Альбомы </h3><ol>";
+                        for (let i = 0; i<teams[k].length; i++)  {
+                            let album = albums[i];
+                            code += "<li>" + album[0] + "<ul><li> количество композиций - " + album [1]
+                        } 
+                }
+            }
+
+          document.write(code);*/
+        
+    </script>
+
+</body>
+</html>
